@@ -1,0 +1,32 @@
+# Model weights & binaries
+*.keras
+*.h5
+*.tflite
+*.pt
+*.pth
+*.onnx
+
+# Raw datasets & payload files (excluded on purpose)
+*.csv
+xss.txt
+benign*.txt
+input_data.txt
+gemini_generated_*.txt
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets & local config
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
